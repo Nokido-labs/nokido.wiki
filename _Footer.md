@@ -1,1 +1,1 @@
-[Nokido-labs/nokido](https://github.com/Nokido-labs/nokido) · AGPL-3.0 (licence commerciale disponible) · wiki genere depuis `docs/wiki` de v0.20.11 (19c350a) — corrections : ouvrir une issue ou une PR sur le depot.
+[Nokido-labs/nokido](https://github.com/Nokido-labs/nokido) · AGPL-3.0 (licence commerciale disponible) · wiki genere depuis `docs/wiki` de v0.20.12 (5fbcdc8) — corrections : ouvrir une issue ou une PR sur le depot.
