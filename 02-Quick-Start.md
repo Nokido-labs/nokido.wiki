@@ -201,5 +201,5 @@ the chain-of-thought in context.
 
 - Tune cascade priorities in `app/forge_provider_specs.py`.
 - Add custom tools via `tools/forge_*.py` (see [CONTRIBUTING](https://github.com/Nokido-labs/nokido/blob/main/CONTRIBUTING.md)).
-- Read the [Manifesto](https://github.com/Nokido-labs/nokido/blob/main/MANIFESTO.md) for the *why* behind Nokido.
+- Read the [Manifesto](https://github.com/Nokido-labs/nokido/blob/main/docs/i18n/MANIFESTO.en.md) for the *why* behind Nokido.
 - Configure a second client to see multi-agent orchestration (Claude + Gemini).

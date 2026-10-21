@@ -13,7 +13,7 @@ machine without becoming a heap of independent agents. The
 
 This wiki is the **operator manual** — installation, configuration, day-to-day
 workflows, troubleshooting. For the *why* behind Nokido's design, read
-[MANIFESTO.md](https://github.com/Nokido-labs/nokido/blob/main/MANIFESTO.md). For the technical internals, read
+[the Manifesto](https://github.com/Nokido-labs/nokido/blob/main/docs/i18n/MANIFESTO.en.md). For the technical internals, read
 [docs/ARCHITECTURE.md](https://github.com/Nokido-labs/nokido/blob/main/docs/ARCHITECTURE.md).
 
 ---
