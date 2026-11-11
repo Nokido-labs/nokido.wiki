@@ -1,7 +1,7 @@
 # 02 — Quick Start
 
-<!-- revu-le: 2026-09-29 -->
-> Updated: 2026-09-29
+<!-- revu-le: 2026-10-30 -->
+> Updated: 2026-10-30
 
 After [installation](01-Installation), this page walks through the first
 30 minutes of using Nokido.
@@ -80,13 +80,14 @@ Nokido speaks **MCP** (Model Context Protocol). Pick your favorite client :
 
 - [Claude Desktop](04-MCP-Clients-Setup#claude-desktop)
 - [Claude Code](04-MCP-Clients-Setup#claude-code)
-- [Gemini CLI](04-MCP-Clients-Setup#gemini-cli)
+- [Antigravity (agy)](04-MCP-Clients-Setup#antigravity-agy-cli--agi-ide)
 - [Codex CLI](04-MCP-Clients-Setup#codex-cli)
 - [Cline (VS Code)](04-MCP-Clients-Setup#cline)
+- [OpenCode & Mistral Vibe](04-MCP-Clients-Setup#opencode--mistral-vibe)
 
 Or write a custom client : the [Hub API reference](06-Hub-API-Reference)
 documents the tools (read, run, query, rag, ask, orchestrate, etc.) — the exact list
-depends on your agent's ring (`tools/list`).
+depends on your agent's ring (`tools/list`). See also [25 — What's New](25-Whats-New) for conditional reads (`si_etag`) and task status inspection.
 
 ## 🧠 Use the local stack first
 
@@ -119,7 +120,7 @@ python tools/nokido_tui.py
 
 (`nokido-cli` is the plain terminal client, not the TUI.)
 
-One pane per agent (Claude, Gemini, Codex, Cline, Master) plus toggleable views
+One pane per agent (Claude, Antigravity, Codex, Cline, Master) plus toggleable views
 (RAG, services, tasks, health, events...). Keybindings :
 
 - `Tab` — next pane
@@ -202,4 +203,5 @@ the chain-of-thought in context.
 - Tune cascade priorities in `app/forge_provider_specs.py`.
 - Add custom tools via `tools/forge_*.py` (see [CONTRIBUTING](https://github.com/Nokido-labs/nokido/blob/main/CONTRIBUTING.md)).
 - Read the [Manifesto](https://github.com/Nokido-labs/nokido/blob/main/docs/i18n/MANIFESTO.en.md) for the *why* behind Nokido.
-- Configure a second client to see multi-agent orchestration (Claude + Gemini).
+- Configure a second client to see multi-agent orchestration (Claude + Antigravity).
+- Check [25 — What's New](25-Whats-New) for the latest platform updates.

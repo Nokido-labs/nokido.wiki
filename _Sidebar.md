@@ -27,6 +27,7 @@
 - [22 — Governance, cognition & self-safety](22-Governance-Cognition-Safety)
 - [23 — Orchestration & Workflows](23-Orchestration-and-Workflows)
 - [24 — Cloud peers (claude.ai, ChatGPT)](24-Cloud-Peers)
+- [25 — What's new (October 22–30, 2026)](25-Whats-New)
 - [OpenAI Gateway souverain](OpenAI-Gateway)
 - [Nokido — Wiki](README)
 - [SearXNG Keeper](SearXNG-Keeper)
@@ -58,3 +59,4 @@
 - [22 — Gouvernance, cognition & auto-sûreté](22-Governance-Cognition-Safety.fr)
 - [23 — Orchestration & workflows](23-Orchestration-and-Workflows.fr)
 - [24 — Pairs cloud (claude.ai, ChatGPT)](24-Cloud-Peers.fr)
+- [25 — Nouveautés (22–30 octobre 2026)](25-Whats-New.fr)
